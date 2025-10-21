@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://chqxuju5nxs4e"]
+
+[ext_resource type="Script" uid="uid://rp4n610l4l3b" path="res://scripts/Board.gd" id="1_qails"]
+
+[node name="Board" type="Node2D"]
+script = ExtResource("1_qails")
